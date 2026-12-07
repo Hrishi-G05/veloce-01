@@ -7,7 +7,7 @@ Single-page e-commerce product launch website for **Veloce 01** (VYONEX Winter C
 - **Candidate:** Hrishikesh Gaikwad
 - **Role:** Frontend (Frontend Website Work)
 - **GitHub Repository:** https://github.com/Hrishi-G05/veloce-01
-- **Live Deployment (Vercel):** `[To be updated after Vercel deployment]`
+- **Live Deployment (Vercel):** https://veloce-01.vercel.app/
 
 ## Features & Architecture
 
