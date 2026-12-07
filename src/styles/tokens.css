@@ -1,0 +1,22 @@
+:root {
+  /* Strict Assigned Palette */
+  --color-bg: #E5E5E5;
+  --color-ink: #0A0A0A;
+  --color-accent: #E63946;
+  --color-surface: #FFFFFF;
+
+  /* Assigned Google Fonts */
+  --font-display: 'Bebas Neue', Impact, sans-serif;
+  --font-body: 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+
+  /* Superkicks-inspired Rounded Tokens */
+  --radius-pill: 9999px;
+  --radius-card: 12px;
+  --radius-tile: 10px;
+  --radius-sm: 8px;
+
+  /* Layout */
+  --container-max: 1360px;
+  --header-height: 64px;
+}
